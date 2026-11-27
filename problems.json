@@ -1,0 +1,443 @@
+{
+  "meta": {
+    "total": 26,
+    "note": "Open problems in partial differential equations, statistical physics, and transport theory, collected and stated as standalone problems. Status is 'open' where the problem is open as stated, and 'partially open' where a classical or simplified version is solved and the statement given is the unsolved extension. No Lean formalization yet.",
+    "format": "Mirrors the problem-object shape used by the open-math-agents catalog data files."
+  },
+  "problems": [
+    {
+      "id": "p01-the-supercooled-stefan-problem-singularity-formation-at-the",
+      "title": "The supercooled Stefan problem: singularity formation at the front",
+      "statement": "Consider a liquid held below its freezing temperature, described by the heat\nequation in the liquid region, with a moving solidification front. On the front,\ntemperature equals the freezing temperature depressed by surface tension through\nthe Gibbs–Thomson relation, and the front velocity is proportional to the jump in\nheat flux across it. Starting from a smooth, slightly perturbed planar front,\ndetermine whether the front necessarily develops a singularity (a cusp or tip\nsplitting event) in finite time, and if so, characterize the singularity's\nprofile and the conditions on undercooling and surface tension that decide\nbetween singularity formation and restabilization.",
+      "fields": [
+        "Partial differential equations",
+        "free-boundary problems"
+      ],
+      "tags": [
+        "partial differential equations",
+        "free-boundary problems"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p02-tip-selection-in-dendritic-solidification-microscopic-solvab",
+      "title": "Tip selection in dendritic solidification (microscopic solvability)",
+      "statement": "A needle crystal grows into an undercooled melt. Without surface tension, the\ngoverning free-boundary problem admits a continuous family of needle solutions\nparameterized by tip velocity; with small anisotropic surface tension, only a\ndiscrete set survives. Prove, for the full three-dimensional problem with\nanisotropic surface tension, that the selected tip velocity and radius satisfy a\nunique solvability condition in the limit of vanishing surface tension, and\nderive the selection law's dependence on anisotropy strength.",
+      "fields": [
+        "Partial differential equations",
+        "pattern formation"
+      ],
+      "tags": [
+        "partial differential equations",
+        "pattern formation"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p03-homogenized-equations-for-a-mushy-zone-with-evolving-microst",
+      "title": "Homogenized equations for a mushy zone with evolving microstructure",
+      "statement": "A solidifying alloy or solution forms a mushy zone: a porous matrix of solid\ndendrites permeated by liquid whose composition differs from the bulk. Starting\nfrom the microscale equations (heat conduction, solute diffusion, Stokes flow in\nthe pore space, local equilibrium on the dendrite surfaces), derive by\nhomogenization a closed macroscale system for temperature, mean composition,\nand solid fraction, with effective coefficients computed from the pore geometry,\nand prove the homogenized system is the rigorous limit of the microscale one as\nthe dendrite spacing tends to zero.",
+      "fields": [
+        "Partial differential equations",
+        "homogenization theory"
+      ],
+      "tags": [
+        "partial differential equations",
+        "homogenization theory"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p04-survival-probability-of-a-supercooled-volume",
+      "title": "Survival probability of a supercooled volume",
+      "statement": "A volume V of liquid is cooled to a fixed temperature below its freezing point\nand held there. Crystallization begins at nucleation events that occur at\nrandom, at a rate per unit volume per unit time J(T) for homogeneous events and\nat additional rates attached to suspended particles and container surfaces.\n(a) Give the probability that the volume remains entirely liquid after time t.\n(b) The practical question is the scaling: at what volume does the survival\nprobability over a fixed holding time fall below one half, as a function of J(T)\nand the surface terms? (c) Open part: J(T) predicted by classical nucleation\ntheory disagrees with measured rates by many orders of magnitude for most\nliquids. Determine the correction to the classical rate that follows from a\nnon-spherical, diffuse-interface nucleus, and state whether it closes the gap\nfor water.",
+      "fields": [
+        "Stochastic processes",
+        "statistical physics"
+      ],
+      "tags": [
+        "stochastic processes",
+        "statistical physics"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p05-predicting-the-critical-warming-rate-of-a-glass-forming-solu",
+      "title": "Predicting the critical warming rate of a glass-forming solution",
+      "statement": "A glass-forming aqueous solution is cooled fast enough to avoid crystallization\nand reaches a glass. On rewarming at rate R, crystallization begins at a\ntemperature that depends on R, because nuclei formed during cooling grow, and\nnew nuclei form, in the temperature window where growth is fast. Given the\nnucleation rate J(T) and crystal growth rate U(T) as functions of temperature,\nderive the minimum warming rate R_c that keeps the crystallized volume fraction\nbelow a chosen tolerance (the time–temperature–transformation construction made\nrigorous), and determine how R_c scales with the separation between the\ntemperature of maximum nucleation and the temperature of maximum growth. No\nclosed-form or rigorously bounded expression for R_c in terms of J and U\ncurrently exists; the quantity is measured case by case.",
+      "fields": [
+        "Statistical physics",
+        "kinetics of phase transitions"
+      ],
+      "tags": [
+        "statistical physics",
+        "kinetics of phase transitions"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p06-crystallization-kinetics-of-a-glass-during-long-storage-belo",
+      "title": "Crystallization kinetics of a glass during long storage below the glass transition",
+      "statement": "A glass is stored at a temperature below its glass transition temperature Tg for\na very long time. Two slow processes run: structural relaxation of the glass\ntoward the equilibrium liquid line (physical aging), and nucleation at rates\nthat are small but nonzero. Determine the time to a fixed small crystallized\nfraction as a function of storage temperature offset below Tg, using a\nrelaxation model (for example a stretched-exponential enthalpy recovery law)\ncoupled to nucleation kinetics, and determine whether there is a storage\ntemperature that maximizes the time — trading slower relaxation against the\nnucleation rate's own temperature dependence.",
+      "fields": [
+        "Statistical physics",
+        "materials physics"
+      ],
+      "tags": [
+        "statistical physics",
+        "materials physics"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p07-the-kauzmann-bound-for-aqueous-glass-formers",
+      "title": "The Kauzmann bound for aqueous glass formers",
+      "statement": "For a supercooled liquid, extrapolating the entropy difference between liquid\nand crystal below the melting point reaches zero at the Kauzmann temperature\nT_K. Determine, for a model aqueous solution with a realistic excess-entropy\ncurve, whether the glass transition intervenes before T_K for all achievable\ncooling protocols, and compute the configurational entropy at Tg as a fraction\nof the entropy of fusion. State the result as a bound on how far below Tg any\nstorage protocol can usefully go.",
+      "fields": [
+        "Statistical physics"
+      ],
+      "tags": [
+        "statistical physics"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p08-the-two-factor-cooling-problem-stated-quantitatively",
+      "title": "The two-factor cooling problem, stated quantitatively",
+      "statement": "phenomena).\n\nA membrane-bounded aqueous compartment containing a dissolved solute is cooled\nat constant rate B. Water crosses the membrane at a rate set by the hydraulic\nconductivity L_p(T), which falls with temperature by an Arrhenius law; solute\ncrosses more slowly, characterized by a permeability and a reflection\ncoefficient (the Kedem–Katchalsky two-parameter description), and the\ncompartment's equilibrium volume follows the Boyle–van 't Hoff relation. Cooling\nconcentrates the remaining liquid, which depresses its freezing point; the\nprobability per unit time of ice forming inside the compartment rises steeply\nwith the amount of supercooling of the interior. Two damage integrals compete:\none accumulating with time spent in concentrated solution at high subzero\ntemperatures (dominant at small B), one given by the probability of internal ice\n(dominant at large B). Prove that the total damage, as a function of B, has a\nunique interior minimum under stated conditions on L_p(T) and the nucleation\nrate, and derive how the minimizing B scales with compartment size, membrane\nconductivity, and its activation energy.",
+      "fields": [
+        "Ordinary differential equations",
+        "mathematical biology (transport phenomena)"
+      ],
+      "tags": [
+        "ordinary differential equations",
+        "mathematical biology (transport phenomena)"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p09-optimal-addition-and-removal-of-a-permeating-solute-under-vo",
+      "title": "Optimal addition and removal of a permeating solute under volume constraints",
+      "statement": "A membrane-bounded compartment (water and solute transport as in Problem 8) is\nexposed to an external concentration c_ext(t) that the experimenter controls.\nThe compartment's volume must stay within a prescribed band [V_min, V_max] at\nall times, and a toxicity cost accumulates as a functional of internal\nconcentration and time. Find the control c_ext(t) that moves the compartment\nfrom zero internal solute to a target internal concentration, and later back to\nzero, in minimum total cost, subject to the volume constraint — and prove\nwhether the optimal control is bang-bang, a ramp, or a sequence of steps, as a\nfunction of the membrane parameters.",
+      "fields": [
+        "Optimal control theory"
+      ],
+      "tags": [
+        "optimal control theory"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p10-recrystallization-kinetics-in-a-concentrated-frozen-solution",
+      "title": "Recrystallization kinetics in a concentrated frozen solution",
+      "statement": "A frozen aqueous solution holds a population of ice crystals in a concentrated\nliquid matrix. At fixed subzero temperature, large crystals grow at the expense\nof small ones (Ostwald ripening), driven by the curvature dependence of the\nmelting point. The classical Lifshitz–Slyozov–Wagner theory assumes a dilute\ndispersion and diffusion-limited growth in an infinite medium. Extend the\ntheory to the concentrated case — crystal volume fractions of order one half,\nfinite matrix channels between crystals, and solute rejection at the moving\ninterfaces — and determine the growth law for the mean crystal radius and the\nshape of the asymptotic size distribution.",
+      "fields": [
+        "Statistical physics",
+        "coarsening theory"
+      ],
+      "tags": [
+        "statistical physics",
+        "coarsening theory"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p11-thermal-stress-and-fracture-of-a-glass-forming-body-under-a",
+      "title": "Thermal stress and fracture of a glass-forming body under a prescribed cooling history",
+      "statement": "A body of glass-forming liquid is cooled through its glass transition at a\nprescribed rate, possibly different at the surface and the interior. Below the\ntransition the material is an elastic solid with a thermal expansion\ncoefficient that differs from the liquid's; near the transition it is\nviscoelastic and stress relaxes on a temperature-dependent timescale. Compute\nthe residual stress field after cooling to a uniform low temperature, and\nderive a fracture criterion: the largest body size, or the fastest cooling\nrate, for which the maximum principal stress stays below the material's\nfracture strength everywhere. The criterion is known in closed form only for\nslabs and spheres under uniform cooling; the open problem is the criterion for\narbitrary geometry and for cooling histories with a spatially nonuniform rate.",
+      "fields": [
+        "Continuum mechanics",
+        "fracture mechanics"
+      ],
+      "tags": [
+        "continuum mechanics",
+        "fracture mechanics"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p12-volumetric-heating-uniformity-limits-of-internal-heat-genera",
+      "title": "Volumetric heating: uniformity limits of internal heat generation",
+      "statement": "A cold solid body of characteristic size L must be warmed through a temperature\nwindow as fast as possible, because a competing process (Problem 5) runs inside\nthe window. Heat supplied at the surface diffuses inward on the timescale\nL²/κ, which grows with size; heat generated volumetrically — by an applied\nelectromagnetic field absorbed throughout the body, or by dispersed magnetic\nparticles driven by an alternating field — does not have that scaling, but its\ndeposition profile is nonuniform and temperature-dependent. For a sphere with\ntemperature-dependent absorption, determine the deposition profile that\nminimizes the maximum temperature difference across the body during a warm at\nprescribed mean rate, and find the largest L for which the spread can be kept\nbelow a given tolerance.",
+      "fields": [
+        "Partial differential equations",
+        "electromagnetic theory"
+      ],
+      "tags": [
+        "partial differential equations",
+        "electromagnetic theory"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p13-the-bioheat-equation-with-a-phase-change-sink-and-a-moving-p",
+      "title": "The bioheat equation with a phase-change sink and a moving perfusion field",
+      "statement": "A region of porous, fluid-perfused material is described by a Pennes-type\nequation: heat conduction, a perfusion source term proportional to the\ndifference between local temperature and the temperature of the perfusing\nfluid, and advection by the perfusing flow. Now let the material undergo a\nphase change in part of the region, so the perfusion field itself changes —\nchannels blocked by solid phase carry no flow. Formulate the coupled system\n(temperature, phase boundary, perfusion field with phase-dependent\npermeability), prove existence of weak solutions, and determine whether the\nphase boundary can advance into a region the perfusion can no longer reach —\na self-sealing front.",
+      "fields": [
+        "Partial differential equations"
+      ],
+      "tags": [
+        "partial differential equations"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p14-optimal-branching-murray-s-law-beyond-steady-laminar-flow",
+      "title": "Optimal branching: Murray's law beyond steady laminar flow",
+      "statement": "A channel network distributes fluid from one inlet to a volume of outlets.\nMinimizing the sum of pumping power and a cost proportional to channel volume\ngives the classical branching law: the cube of a parent channel's radius equals\nthe sum of the cubes of its children's radii. Extend the optimization to\n(a) pulsatile flow, (b) a shear-thinning (non-Newtonian) fluid, and (c) a\nnetwork whose channels can be partially obstructed, so the design objective is\nexpected delivered flow under random obstruction rather than nominal flow.\nDetermine in each case whether a power-law branching rule survives, and with\nwhat exponent.",
+      "fields": [
+        "Calculus of variations",
+        "fluid mechanics"
+      ],
+      "tags": [
+        "calculus of variations",
+        "fluid mechanics"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p15-washout-kinetics-and-the-inverse-problem-of-compartment-dist",
+      "title": "Washout kinetics and the inverse problem of compartment distributions",
+      "statement": "A network of compartments with a distribution of transit times is perfused with\na tracer, or with a solution whose concentration ramps in time; the outlet\nconcentration is observed. The outlet curve is the Laplace transform of the\ntransit-time distribution. Recovering that distribution is an ill-posed inverse\nLaplace problem. Determine the best achievable resolution: given outlet data\nwith noise level δ, how many independent features of the transit-time\ndistribution (modes, quantiles, tail mass) can be recovered with controlled\nerror, and which regularization achieves it? Apply the bound to the concrete\nquestion of detecting a subpopulation of compartments whose transit time is ten\ntimes the median — the signature of a region the perfusate barely reaches.",
+      "fields": [
+        "Inverse problems",
+        "analysis"
+      ],
+      "tags": [
+        "inverse problems",
+        "analysis"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p16-minimum-cost-delivery-of-a-solute-through-a-network-under-a",
+      "title": "Minimum-cost delivery of a solute through a network under a toxicity budget",
+      "statement": "A branching network (geometry as in Problem 14) is perfused with a solution\nwhose inlet concentration c_in(t) is controlled. Every point of the surrounding\nmedium must reach at least a target concentration of the solute by time T —\nthat is the delivery requirement — while a cost accumulates everywhere as a\nfunctional of local concentration and exposure time (the solute is damaging in\nproportion to dose). Find the inlet protocol c_in(t), and the flow rate\nprotocol if it too is controlled, that meets the delivery requirement at\nminimum total cost, and determine how the minimum cost scales with network\ndepth and with the spread of transit times from Problem 15.",
+      "fields": [
+        "Optimal control theory",
+        "network flows"
+      ],
+      "tags": [
+        "optimal control theory",
+        "network flows"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p17-oxygen-delivery-by-discrete-carriers-the-stochastic-krogh-pr",
+      "title": "Oxygen delivery by discrete carriers: the stochastic Krogh problem",
+      "statement": "The classical result (1919, solved) gives the oxygen concentration field around\na single straight channel supplying a surrounding cylinder of consuming\nmaterial by diffusion, with the channel treated as a continuous source at fixed\nconcentration. Replace the continuous source with reality at small scales: the\nchannel carries discrete particles, each storing a finite quantity of oxygen\nand releasing it at a rate depending on local concentration, arriving as a\npoint process in time. Determine the distribution — not just the mean — of the\nminimum oxygen concentration in the cylinder, and the probability that any\npoint falls below a critical concentration, as a function of particle size,\nparticle spacing, and consumption rate.",
+      "fields": [
+        "Stochastic processes",
+        "transport theory"
+      ],
+      "tags": [
+        "stochastic processes",
+        "transport theory"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p18-storage-capacity-of-a-pressurized-microsphere-versus-diffusi",
+      "title": "Storage capacity of a pressurized microsphere versus diffusive release",
+      "statement": "A rigid spherical shell of radius a and wall thickness h stores gas at internal\npressure P (of order 1,000 atmospheres in the design on record) and releases it\nthrough the wall, or through controlled pores, at a rate driven by the\nconcentration difference across the wall. Given a fracture-strength bound on\nthe wall material, derive the maximum storable gas per unit particle volume as\na function of a, and the release timescale as a function of wall permeability.\nThen the transport question: a suspension of such particles at volume fraction\nφ in a flowing liquid delivers gas to a consuming region; determine the\neffective delivery capacity per unit volume of suspension relative to the same\nvolume of a dissolved-gas carrier at physiological partial pressures, and find\nthe particle radius that maximizes delivered gas per unit added suspension\nviscosity.",
+      "fields": [
+        "Mathematical physics",
+        "transport theory"
+      ],
+      "tags": [
+        "mathematical physics",
+        "transport theory"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p19-dissolution-kinetics-of-a-gas-filled-microbubble-in-a-flowin",
+      "title": "Dissolution kinetics of a gas-filled microbubble in a flowing liquid",
+      "statement": "A spherical gas bubble of initial radius a₀, stabilized by a thin shell, is\ninjected into a flowing liquid undersaturated in the bubble's gas. The bubble\nshrinks as gas dissolves across its surface (the Epstein–Plesset mechanism),\nwhile the flow renews the surrounding liquid and the shell's permeability may\nchange as it dissolves. Compute the bubble's lifetime and the spatial profile\nof released gas along the flow path, and determine the initial size\ndistribution that maximizes the fraction of the gas released inside a target\nregion rather than upstream of it.",
+      "fields": [
+        "Partial differential equations",
+        "fluid mechanics"
+      ],
+      "tags": [
+        "partial differential equations",
+        "fluid mechanics"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p20-collective-transport-of-a-dense-suspension-at-low-reynolds-n",
+      "title": "Collective transport of a dense suspension at low Reynolds number",
+      "statement": "Particles of radius a move in a viscous liquid at Reynolds number ≪ 1, at\nvolume fractions φ up to 0.5 — far beyond the dilute regime where Stokes' law\nfor an isolated sphere and the Einstein viscosity correction hold. Determine\nthe effective viscosity and the shear-induced self-diffusivity of the\nsuspension as functions of φ in the dense regime, and in particular whether a\nsuspension of particles that actively load and unload a dissolved gas (changing\ntheir effective buoyancy and the liquid's composition as they go) develops\nmacroscopic concentration patterns — a collective instability — absent for\npassive particles.",
+      "fields": [
+        "Fluid mechanics",
+        "statistical physics"
+      ],
+      "tags": [
+        "fluid mechanics",
+        "statistical physics"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p21-size-scaling-of-cooling-and-warming-why-small-is-easy",
+      "title": "Size scaling of cooling and warming: why small is easy",
+      "statement": "For a body of characteristic size L cooled or warmed at its surface, the\ninternal temperature spread scales as L²/κ times the surface rate, while the\nrate limits set by phase-change kinetics (Problems 4 and 5) are\nsize-independent properties of the material. Derive the critical size L* at\nwhich surface-driven protocols necessarily violate a prescribed internal\ntemperature-spread tolerance during warming through a fixed temperature window,\nand show how L* moves when volumetric heating (Problem 12) replaces surface\nheating. State the result as a bound: the largest body, in grams for an\naqueous system, that a given protocol class can carry through the window.",
+      "fields": [
+        "Mathematical physics",
+        "scaling analysis"
+      ],
+      "tags": [
+        "mathematical physics",
+        "scaling analysis"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p22-damage-as-a-functional-of-a-temperature-history-the-exposure",
+      "title": "Damage as a functional of a temperature history: the exposure-integral problem",
+      "statement": "A sample accumulates damage during a process at an instantaneous rate k(T, c)\ndepending on temperature and on the local concentration of a protective solute,\nboth varying in space and time. The total damage is the integral of k over the\nprocess. (a) Given only a recorded temperature history at the surface and a\nknown concentration protocol, bound the total damage from above and below.\n(b) Determine which single scalar summary of the temperature history — time\nabove a threshold, an Arrhenius-weighted integral, a two-parameter family —\nbest predicts measured damage across a library of cases, in the sense of\nmaximal explained variance, and prove the sense in which the Arrhenius-weighted\nintegral is the right summary when k has Arrhenius form. (c) Open part: the\nexisting exposure measures in use count time and temperature but omit the\nprotective solute's concentration and the medications present; derive the\ncorrection terms.",
+      "fields": [
+        "Analysis",
+        "survival theory"
+      ],
+      "tags": [
+        "analysis",
+        "survival theory"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p23-distinguishing-loss-from-under-recovery-in-a-counting-measur",
+      "title": "Distinguishing loss from under-recovery in a counting measurement",
+      "statement": "A measurement pipeline counts molecular species in a sample and reports\nrelative abundances. After a treatment, one class of species is systematically\nunder-represented. Two explanations fit the same data: the treatment removed\nor degraded that class, or the treatment changed the sample so the pipeline\nrecovers that class less efficiently. Without spike-in standards (known\nquantities of exogenous material added before processing), are the two\nexplanations identifiable from the count data alone? If not — the expected\nanswer — characterize exactly which additional measurement (spike-ins at which\nstage, an orthogonal counting method on a subsample) restores identifiability,\nand give the minimum spike-in design that separates the two explanations at a\nstated confidence level.",
+      "fields": [
+        "Statistics"
+      ],
+      "tags": [
+        "statistics"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p24-metabolic-suppression-and-the-temperature-scaling-of-waiting",
+      "title": "Metabolic suppression and the temperature-scaling of waiting time",
+      "statement": "A chemical reaction network's rates scale with temperature by individual\nArrhenius factors with different activation energies, so cooling does not slow\nall processes uniformly: the network's slow modes change identity as\ntemperature falls. For a network with a damage mode (a reaction sequence whose\nprogress is irreversible) and a maintenance mode (one that repairs or holds\nstate), determine the temperature that maximizes the ratio of maintenance rate\nto damage rate, and the total waiting time purchasable by holding at that\ntemperature versus at a lower one. Determine whether an interior optimum\nexists generically, or only for special activation-energy orderings.",
+      "fields": [
+        "Mathematical biology",
+        "dynamical systems"
+      ],
+      "tags": [
+        "mathematical biology",
+        "dynamical systems"
+      ],
+      "status": "open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p25-thermal-hysteresis-by-adsorption-inhibition-the-curved-inter",
+      "title": "Thermal hysteresis by adsorption–inhibition: the curved-interface bound",
+      "statement": "Certain proteins adsorb to the surface of a growing ice crystal and pin the\ninterface between adsorption sites spaced d apart. The interface can then\nadvance only by bulging between the pins, and the curvature raises the local\nfreezing-point depression through the Gibbs–Thomson effect, halting growth\nuntil the undercooling exceeds a threshold — the measured thermal hysteresis.\nDerive the threshold undercooling as a function of d and the interfacial\nenergy, for a three-dimensional interface bulging between a disordered array of\npins (existing derivations assume a regular lattice), and determine the\nspacing distribution that maximizes hysteresis at fixed surface coverage.",
+      "fields": [
+        "Statistical physics",
+        "interfacial phenomena"
+      ],
+      "tags": [
+        "statistical physics",
+        "interfacial phenomena"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    },
+    {
+      "id": "p26-controlled-extracellular-freezing-the-coupled-ice-solute-vol",
+      "title": "Controlled extracellular freezing: the coupled ice–solute–volume system",
+      "statement": "A population of membrane-bounded compartments sits in an extracellular medium\nin which ice has formed, so the medium's solute concentration is set by the\nice fraction through the phase diagram, rising as temperature falls. Each\ncompartment loses water to the medium (Problem 8's transport law) and so\nconcentrates internally and avoids internal ice, at the price of shrinkage and\nsolute exposure. For a prescribed cooling schedule, compute the trajectory of\nthe coupled system (ice fraction, medium concentration, compartment volume\ndistribution), and find the cooling schedule that keeps every compartment's\nvolume above a survival threshold while keeping internal supercooling below\nthe nucleation threshold of Problem 4. Determine how the answer changes when\nthe compartments can synthesize and export an additional solute of their own\non a slow timescale.",
+      "fields": [
+        "Ordinary differential equations",
+        "transport phenomena"
+      ],
+      "tags": [
+        "ordinary differential equations",
+        "transport phenomena"
+      ],
+      "status": "partially open",
+      "kind": "unformalized",
+      "category": "unformalized",
+      "source": "Collected list, contributed for the Left to Solve catalog"
+    }
+  ]
+}
